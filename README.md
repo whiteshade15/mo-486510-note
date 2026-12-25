@@ -1,6 +1,6 @@
 # The sign of a weighted sum of Gaussian-binomial coefficients (MathOverflow question 486510)
 
-*Cyrus (whiteshade15), December 2026.*
+*Cyrus White (whiteshade15), December 2026.*
 
 > **AI assistance.** The proof below was found and written with the help of an AI system (Claude, Anthropic). I have read it and checked it, and the numerical checks were run by computer. Errors are mine to correct; comments are welcome.
 
@@ -106,4 +106,4 @@ by (b), because $L > R$. As every $v_i \ge 0$, each $D_C \ge 0$, so $D \ge 0$.
 - **A stronger statement seems true.** Numerically, for every threshold $t$, the number of pairs with $|\lambda| \ge t$ is at least the number with $|\mu| \ge t$ (checked in 593,100 cases). We have not proved it, and it is not needed here.
 - **Numerical checks.** The table of the question ($s = 10$, $u_c = 3$) is reproduced exactly. For all $s \le 25$ and all admissible $u_c, n_L, n_R$ (32,500 cases), $\operatorname{sgn} D$ equals $\operatorname{sgn}(n_L - n_R)$ when $s - u_c \le (n_L + n_R) u_c$, and $D = 0$ otherwise, with no exception. A brute force over pairs $(\lambda, \mu)$ confirms $D_C \ge 0$ for every multiset $C$ in a smaller range.
 
-*Cyrus (whiteshade15)*
+*Cyrus White (whiteshade15)*
